@@ -3,21 +3,77 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <script src="https://code.jquery.com/jquery-3.6.3.slim.min.js"
-    integrity="sha256-ZwqZIVdD3iXNyGHbSYdsmWP//UBokj2FHAxKuSBKDSo=" crossorigin="anonymous"></script>
+  <meta name="description" content="Development of this website has stopped. A new Microsoft Student Chapter VIT AP website is on the way." />
   <title>MSC Chapter VIT AP</title>
   <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #0C1821;
+      color: #CCC9DC;
+      font-family: 'Work Sans', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+    }
+
+    .logo { width: 160px; height: auto; margin-bottom: 32px; }
+
+    h1 {
+      max-width: 18ch;
+      color: #fff;
+      font-size: clamp(1.75rem, 5vw, 3rem);
+      font-weight: 900;
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .lead { max-width: 46ch; margin-top: 16px; font-size: 1.125rem; }
+
+    h2 { margin-top: 40px; color: #fff; font-size: 1.125rem; }
+
+    ul { list-style: none; margin-top: 8px; }
+
+    li { padding: 4px 0; overflow-wrap: anywhere; }
+
+    a { color: #fff; font-weight: 600; text-underline-offset: 4px; }
+
+    a:hover { color: #CCC9DC; }
+
+    a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
+    footer { padding: 20px 24px; background: #000; color: #fff; font-size: 0.875rem; }
   </style>
 </head>
 
 <body>
-  <!-- <script src="https://cdn.faceio.net/fio.js"></script> -->
-  <div id="root"></div>
-  <script src="src/main.jsx" type="module">
-  </script>
+  <main>
+    <img class="logo" src="./src/assets/bg/logoNoFill.webp" width="408" height="408"
+      alt="Microsoft Student Chapter, Vellore Institute of Technology - AP" />
+    <h1>We are upgrading to a new website</h1>
+    <p class="lead">Development of this website has stopped. Our new website is on the way.</p>
 
+    <h2>Contact us</h2>
+    <ul>
+      <li>Instagram: <a href="https://www.instagram.com/msc_vitap/">msc_vitap</a></li>
+      <li>Email: <a href="mailto:microsoft.chap@vitap.ac.in">microsoft.chap@vitap.ac.in</a></li>
+    </ul>
+  </main>
+
+  <footer>Microsoft Student Chapter VIT AP</footer>
 </body>
 
 </html>
